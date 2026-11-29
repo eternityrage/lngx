@@ -3487,7 +3487,10 @@
     "rescission",
     "surcharged",
     "debar",
-    "transactional"
+    "transactional",
+    "waiver",
+    "reciprocal",
+    "kicker"
   ],
-  "last_updated": "2026-11-29T01:46:04.108423"
+  "last_updated": "2026-11-29T08:23:58.498077"
 }
