@@ -3556,7 +3556,10 @@
     "bioleaching",
     "fidiciary",
     "liquidatable",
-    "piercing"
+    "piercing",
+    "chemosorption",
+    "chemoattraction",
+    "chemoaccumulation"
   ],
-  "last_updated": "2026-12-03T18:41:38.099517"
+  "last_updated": "2026-12-03T20:48:08.003022"
 }
