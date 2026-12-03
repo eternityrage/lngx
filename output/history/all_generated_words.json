@@ -3544,7 +3544,10 @@
     "dealmaking",
     "ratchetup",
     "overdrafting",
-    "bridgingloan"
+    "bridgingloan",
+    "redempt",
+    "forfendment",
+    "tenderer"
   ],
-  "last_updated": "2026-12-02T22:30:04.570048"
+  "last_updated": "2026-12-03T04:31:14.096342"
 }
