@@ -3601,7 +3601,10 @@
     "multicollinearity",
     "conservancy",
     "contracting",
-    "salvageable"
+    "salvageable",
+    "overcapacity",
+    "frictionless",
+    "regeneration"
   ],
-  "last_updated": "2026-12-06T08:38:10.946462"
+  "last_updated": "2026-12-06T14:08:02.065625"
 }
