@@ -3619,7 +3619,10 @@
     "siderometry",
     "escrowor",
     "contingencyfee",
-    "goldplating"
+    "goldplating",
+    "tenability",
+    "contentious",
+    "nonrecurring"
   ],
-  "last_updated": "2026-12-07T09:34:38.619819"
+  "last_updated": "2026-12-07T16:34:48.160596"
 }
