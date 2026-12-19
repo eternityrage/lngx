@@ -3841,7 +3841,10 @@
     "amortizance",
     "disallowance",
     "margining",
-    "radiometry"
+    "radiometry",
+    "capexless",
+    "contractual",
+    "microcontract"
   ],
-  "last_updated": "2026-12-19T14:50:06.090979"
+  "last_updated": "2026-12-19T17:29:35.149398"
 }
