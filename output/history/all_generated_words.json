@@ -3862,7 +3862,10 @@
     "hedgeable",
     "shelving",
     "gilt-edged",
-    "deadweight"
+    "deadweight",
+    "windfall",
+    "garnisship",
+    "moneyness"
   ],
-  "last_updated": "2026-12-20T17:38:25.287827"
+  "last_updated": "2026-12-20T20:30:52.856734"
 }
