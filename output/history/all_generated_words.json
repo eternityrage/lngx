@@ -3865,7 +3865,10 @@
     "deadweight",
     "windfall",
     "garnisship",
-    "moneyness"
+    "moneyness",
+    "overhang",
+    "beartrap",
+    "provisioning"
   ],
-  "last_updated": "2026-12-20T20:30:52.856734"
+  "last_updated": "2026-12-21T00:02:00.149678"
 }
