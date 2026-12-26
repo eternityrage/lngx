@@ -3967,7 +3967,10 @@
     "liensholder",
     "garrisoning",
     "nonaccrual",
-    "backstopping"
+    "backstopping",
+    "underrate",
+    "supersede",
+    "anonymize"
   ],
-  "last_updated": "2026-12-26T15:26:36.480216"
+  "last_updated": "2026-12-26T17:56:49.083894"
 }
