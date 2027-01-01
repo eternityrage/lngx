@@ -4078,7 +4078,10 @@
     "crosscheck",
     "heterogeneity",
     "hysteresis",
-    "piezoresistive"
+    "piezoresistive",
+    "ratcheting",
+    "debtservice",
+    "margincall"
   ],
-  "last_updated": "2027-01-01T20:42:34.149487"
+  "last_updated": "2027-01-01T22:38:36.664536"
 }
